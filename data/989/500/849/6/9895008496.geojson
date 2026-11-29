@@ -9,6 +9,19 @@
     "geom:bbox":"69.70524,34.1556,69.70524,34.1556",
     "geom:latitude":34.1556,
     "geom:longitude":69.70524,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"506",
+    "gn:asciiname":"Kharoti",
+    "gn:country_code":"AF",
+    "gn:dem":2459,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13408116,
+    "gn:latitude":34.1556,
+    "gn:longitude":69.70524,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Khar\u014d\u1e6f\u012b",
+    "gn:timezone":"Asia/Kabul",
     "iso:country":"AF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108561829 (Azra), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13408116: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13408116"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895008496,
-    "wof:lastmodified":1795735125,
+    "wof:lastmodified":1795932320,
     "wof:name":"Khar\u014d\u1e6f\u012b",
     "wof:parent_id":1108561829,
     "wof:placetype":"locality",

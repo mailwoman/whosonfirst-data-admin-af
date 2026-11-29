@@ -9,6 +9,19 @@
     "geom:bbox":"63.9667,35.05,63.9667,35.05",
     "geom:latitude":35.05,
     "geom:longitude":63.9667,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"1904",
+    "gn:asciiname":"Shah-i-Mashhad",
+    "gn:country_code":"AF",
+    "gn:dem":1046,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12047200,
+    "gn:latitude":35.05,
+    "gn:longitude":63.9667,
+    "gn:modification_date":"2019-05-14",
+    "gn:name":"Sh\u0101h-i-Mashhad",
+    "gn:timezone":"Asia/Kabul",
     "iso:country":"AF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108562105 (Jawand), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12047200: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12047200"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895008481,
-    "wof:lastmodified":1795735125,
+    "wof:lastmodified":1795932320,
     "wof:name":"Sh\u0101h-i-Mashhad",
     "wof:parent_id":1108562105,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"65.89214,32.53303,65.89214,32.53303",
     "geom:latitude":32.53303,
     "geom:longitude":65.89214,
+    "gn:admin1_code":"39",
+    "gn:admin2_code":"2601",
+    "gn:asciiname":"Dehyak",
+    "gn:country_code":"AF",
+    "gn:dem":1477,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":1449917,
+    "gn:latitude":32.53303,
+    "gn:longitude":65.89214,
+    "gn:modification_date":"2018-02-17",
+    "gn:name":"Dehyak",
+    "gn:timezone":"Asia/Kabul",
     "iso:country":"AF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108562547 (Tirin Kot), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1449917: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1449917"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895008476,
-    "wof:lastmodified":1795735125,
+    "wof:lastmodified":1795932320,
     "wof:name":"Dehyak",
     "wof:parent_id":1108562547,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"65.97801,36.61076,65.97801,36.61076",
     "geom:latitude":36.61076,
     "geom:longitude":65.97801,
+    "gn:admin1_code":"31",
+    "gn:admin2_code":"1701",
+    "gn:asciiname":"Khwajah Gogirdak",
+    "gn:country_code":"AF",
+    "gn:dem":388,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13408426,
+    "gn:latitude":36.61076,
+    "gn:longitude":65.97801,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Khw\u0101jah G\u014dgirdak",
+    "gn:timezone":"Asia/Kabul",
     "iso:country":"AF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108562489 (Shibirghan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13408426: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13408426"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895008500,
-    "wof:lastmodified":1795735125,
+    "wof:lastmodified":1795932320,
     "wof:name":"Khw\u0101jah G\u014dgirdak",
     "wof:parent_id":1108562489,
     "wof:placetype":"locality",

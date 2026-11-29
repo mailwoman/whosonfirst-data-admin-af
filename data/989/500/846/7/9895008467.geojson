@@ -9,6 +9,19 @@
     "geom:bbox":"68.00535,31.95586,68.00535,31.95586",
     "geom:latitude":31.95586,
     "geom:longitude":68.00535,
+    "gn:admin1_code":"28",
+    "gn:admin2_code":"2509",
+    "gn:asciiname":"Muhammad Yar Kelay",
+    "gn:country_code":"AF",
+    "gn:dem":2196,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":1133024,
+    "gn:latitude":31.95586,
+    "gn:longitude":68.00535,
+    "gn:modification_date":"2018-02-17",
+    "gn:name":"Mu\u1e29ammad Y\u0101r K\u00ealay",
+    "gn:timezone":"Asia/Kabul",
     "iso:country":"AF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108562471 (Shamulzayi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1133024: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1133024"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895008467,
-    "wof:lastmodified":1795735125,
+    "wof:lastmodified":1795932320,
     "wof:name":"Mu\u1e29ammad Y\u0101r K\u00ealay",
     "wof:parent_id":1108562471,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"70.73409,37.20377,70.73409,37.20377",
     "geom:latitude":37.20377,
     "geom:longitude":70.73409,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"1114",
+    "gn:asciiname":"Ghala Dara Bala",
+    "gn:country_code":"AF",
+    "gn:dem":2243,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12547484,
+    "gn:latitude":37.20377,
+    "gn:longitude":70.73409,
+    "gn:modification_date":"2023-08-02",
+    "gn:name":"Ghala Dara Bala",
+    "gn:timezone":"Asia/Kabul",
     "iso:country":"AF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108561817 (Arghanj Khaw), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12547484: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12547484"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895008483,
-    "wof:lastmodified":1795735125,
+    "wof:lastmodified":1795932320,
     "wof:name":"Ghala Dara Bala",
     "wof:parent_id":1108561817,
     "wof:placetype":"locality",

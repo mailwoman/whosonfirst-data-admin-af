@@ -9,6 +9,19 @@
     "geom:bbox":"70.29459,34.52944,70.29459,34.52944",
     "geom:latitude":34.52944,
     "geom:longitude":70.29459,
+    "gn:admin1_code":"35",
+    "gn:admin2_code":"902",
+    "gn:asciiname":"Lamatak",
+    "gn:country_code":"AF",
+    "gn:dem":622,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13408363,
+    "gn:latitude":34.52944,
+    "gn:longitude":70.29459,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Lama\u1e6fak",
+    "gn:timezone":"Asia/Kabul",
     "iso:country":"AF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108562393 (Qarghayi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13408363: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13408363"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895008498,
-    "wof:lastmodified":1795735125,
+    "wof:lastmodified":1795932320,
     "wof:name":"Lama\u1e6fak",
     "wof:parent_id":1108562393,
     "wof:placetype":"locality",

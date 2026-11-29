@@ -9,6 +9,19 @@
     "geom:bbox":"69.05594,34.12587,69.05594,34.12587",
     "geom:latitude":34.12587,
     "geom:longitude":69.05594,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"505",
+    "gn:asciiname":"Karomeet",
+    "gn:country_code":"AF",
+    "gn:dem":2037,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLF",
+    "gn:geonameid":11695989,
+    "gn:latitude":34.12587,
+    "gn:longitude":69.05594,
+    "gn:modification_date":"2018-02-17",
+    "gn:name":"Karomeet",
+    "gn:timezone":"Asia/Kabul",
     "iso:country":"AF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108562361 (Puli Alam), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695989: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695989"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895008480,
-    "wof:lastmodified":1795735125,
+    "wof:lastmodified":1795932320,
     "wof:name":"Karomeet",
     "wof:parent_id":1108562361,
     "wof:placetype":"locality",

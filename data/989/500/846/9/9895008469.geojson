@@ -9,6 +9,19 @@
     "geom:bbox":"67.31713,36.54042,67.31713,36.54042",
     "geom:latitude":36.54042,
     "geom:longitude":67.31713,
+    "gn:admin1_code":"30",
+    "gn:admin2_code":"1615",
+    "gn:asciiname":"Marmul",
+    "gn:country_code":"AF",
+    "gn:dem":1437,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":1133791,
+    "gn:latitude":36.54042,
+    "gn:longitude":67.31713,
+    "gn:modification_date":"2018-02-17",
+    "gn:name":"Marmul",
+    "gn:timezone":"Asia/Kabul",
     "iso:country":"AF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108562253 (Marmul), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1133791: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1133791"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895008469,
-    "wof:lastmodified":1795735125,
+    "wof:lastmodified":1795932320,
     "wof:name":"Marmul",
     "wof:parent_id":1108562253,
     "wof:placetype":"locality",

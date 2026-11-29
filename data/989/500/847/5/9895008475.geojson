@@ -9,6 +9,19 @@
     "geom:bbox":"68.45,33.31667,68.45,33.31667",
     "geom:latitude":33.31667,
     "geom:longitude":68.45,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"614",
+    "gn:asciiname":"Andar",
+    "gn:country_code":"AF",
+    "gn:dem":2074,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":1148677,
+    "gn:latitude":33.31667,
+    "gn:longitude":68.45,
+    "gn:modification_date":"2018-02-17",
+    "gn:name":"Andar",
+    "gn:timezone":"Asia/Kabul",
     "iso:country":"AF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108561805 (Andar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1148677: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1148677"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895008475,
-    "wof:lastmodified":1795735125,
+    "wof:lastmodified":1795932320,
     "wof:name":"Andar",
     "wof:parent_id":1108561805,
     "wof:placetype":"locality",
