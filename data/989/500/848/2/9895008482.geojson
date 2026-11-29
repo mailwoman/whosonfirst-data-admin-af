@@ -9,6 +9,19 @@
     "geom:bbox":"70.85016,37.11073,70.85016,37.11073",
     "geom:latitude":37.11073,
     "geom:longitude":70.85016,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"1114",
+    "gn:asciiname":"Aryan",
+    "gn:country_code":"AF",
+    "gn:dem":2732,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12547483,
+    "gn:latitude":37.11073,
+    "gn:longitude":70.85016,
+    "gn:modification_date":"2023-08-02",
+    "gn:name":"Aryan",
+    "gn:timezone":"Asia/Kabul",
     "iso:country":"AF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108561817 (Arghanj Khaw), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12547483: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12547483"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895008482,
-    "wof:lastmodified":1795735125,
+    "wof:lastmodified":1795932320,
     "wof:name":"Aryan",
     "wof:parent_id":1108561817,
     "wof:placetype":"locality",

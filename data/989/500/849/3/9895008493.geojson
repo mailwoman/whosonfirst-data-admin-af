@@ -9,6 +9,19 @@
     "geom:bbox":"65.85383,33.79377,65.85383,33.79377",
     "geom:latitude":33.79377,
     "geom:longitude":65.85383,
+    "gn:admin1_code":"41",
+    "gn:admin2_code":"3405",
+    "gn:asciiname":"Dahan-e Kaian",
+    "gn:country_code":"AF",
+    "gn:dem":2389,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13407979,
+    "gn:latitude":33.79377,
+    "gn:longitude":65.85383,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Dah\u0101n-e Ka\u012b\u0101n",
+    "gn:timezone":"Asia/Kabul",
     "iso:country":"AF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108562133 (Khadir), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13407979: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13407979"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895008493,
-    "wof:lastmodified":1795735125,
+    "wof:lastmodified":1795932320,
     "wof:name":"Dah\u0101n-e Ka\u012b\u0101n",
     "wof:parent_id":1108562133,
     "wof:placetype":"locality",

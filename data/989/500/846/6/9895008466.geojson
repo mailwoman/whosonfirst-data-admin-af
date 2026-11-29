@@ -9,6 +9,19 @@
     "geom:bbox":"63.32886,35.58408,63.32886,35.58408",
     "geom:latitude":35.58408,
     "geom:longitude":63.32886,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"1906",
+    "gn:asciiname":"Bala Murghab",
+    "gn:country_code":"AF",
+    "gn:dem":466,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA2",
+    "gn:geonameid":1132770,
+    "gn:latitude":35.58408,
+    "gn:longitude":63.32886,
+    "gn:modification_date":"2026-04-16",
+    "gn:name":"Bala Murghab",
+    "gn:timezone":"Asia/Kabul",
     "iso:country":"AF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108561847 (Bala Murghab), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1132770: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1132770"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895008466,
-    "wof:lastmodified":1795735125,
+    "wof:lastmodified":1795932320,
     "wof:name":"Bala Murghab",
     "wof:parent_id":1108561847,
     "wof:placetype":"locality",

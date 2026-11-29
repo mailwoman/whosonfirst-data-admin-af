@@ -9,6 +9,19 @@
     "geom:bbox":"65.91297,32.52272,65.91297,32.52272",
     "geom:latitude":32.52272,
     "geom:longitude":65.91297,
+    "gn:admin1_code":"39",
+    "gn:admin2_code":"2601",
+    "gn:asciiname":"Dehyak Sur Kanay",
+    "gn:country_code":"AF",
+    "gn:dem":1539,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":1143379,
+    "gn:latitude":32.52272,
+    "gn:longitude":65.91297,
+    "gn:modification_date":"2018-02-17",
+    "gn:name":"Dehyak S\u016br K\u0101\u1e49ay",
+    "gn:timezone":"Asia/Kabul",
     "iso:country":"AF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108562547 (Tirin Kot), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1143379: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1143379"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895008473,
-    "wof:lastmodified":1795735125,
+    "wof:lastmodified":1795932320,
     "wof:name":"Dehyak S\u016br K\u0101\u1e49ay",
     "wof:parent_id":1108562547,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"65.81033,36.62454,65.81033,36.62454",
     "geom:latitude":36.62454,
     "geom:longitude":65.81033,
+    "gn:admin1_code":"31",
+    "gn:admin2_code":"1701",
+    "gn:asciiname":"Chihil Mard",
+    "gn:country_code":"AF",
+    "gn:dem":366,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13408425,
+    "gn:latitude":36.62454,
+    "gn:longitude":65.81033,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Chihil Mard",
+    "gn:timezone":"Asia/Kabul",
     "iso:country":"AF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108562489 (Shibirghan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13408425: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13408425"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895008499,
-    "wof:lastmodified":1795735125,
+    "wof:lastmodified":1795932320,
     "wof:name":"Chihil Mard",
     "wof:parent_id":1108562489,
     "wof:placetype":"locality",

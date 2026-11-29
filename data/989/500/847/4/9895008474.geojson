@@ -9,6 +9,19 @@
     "geom:bbox":"64.99405,32.73935,64.99405,32.73935",
     "geom:latitude":32.73935,
     "geom:longitude":64.99405,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"2305",
+    "gn:asciiname":"Deh Yak",
+    "gn:country_code":"AF",
+    "gn:dem":1502,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":1143389,
+    "gn:latitude":32.73935,
+    "gn:longitude":64.99405,
+    "gn:modification_date":"2018-02-17",
+    "gn:name":"Deh Yak",
+    "gn:timezone":"Asia/Kabul",
     "iso:country":"AF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421171025 (Baghran), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1143389: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1143389"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895008474,
-    "wof:lastmodified":1795735125,
+    "wof:lastmodified":1795932320,
     "wof:name":"Deh Yak",
     "wof:parent_id":421171025,
     "wof:placetype":"locality",

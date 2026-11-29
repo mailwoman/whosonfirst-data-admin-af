@@ -9,6 +9,19 @@
     "geom:bbox":"65.88283,33.81116,65.88283,33.81116",
     "geom:latitude":33.81116,
     "geom:longitude":65.88283,
+    "gn:admin1_code":"41",
+    "gn:admin2_code":"3405",
+    "gn:asciiname":"Karamzar",
+    "gn:country_code":"AF",
+    "gn:dem":2507,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13407980,
+    "gn:latitude":33.81116,
+    "gn:longitude":65.88283,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Karamz\u0101r",
+    "gn:timezone":"Asia/Kabul",
     "iso:country":"AF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108562133 (Khadir), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13407980: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13407980"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895008494,
-    "wof:lastmodified":1795735125,
+    "wof:lastmodified":1795932320,
     "wof:name":"Karamz\u0101r",
     "wof:parent_id":1108562133,
     "wof:placetype":"locality",
